@@ -115,5 +115,14 @@ limitations under the License.
     android:padding="4dip"
     android:typeface="monospace"
     />
+
+    <TextView android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/myname"
+        android:gravity="center_horizontal"
+        android:textSize="@dimen/font_large"
+        android:textColor="@color/light_blue"
+        android:paddingBottom="16dip"
+        />
 </LinearLayout>
 
